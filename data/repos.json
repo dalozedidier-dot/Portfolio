@@ -1,5 +1,19 @@
 [
   {
+    "name": "VDT",
+    "full_name": "dalozedidier-dot/VDT",
+    "html_url": "https://github.com/dalozedidier-dot/VDT",
+    "description": "Viabilité dynamique et transformabilité · Programme de recherche de Didier Daloze",
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-12-18T11:57:36Z",
+    "archived": false,
+    "fork": false,
+    "is_template": false
+  },
+  {
     "name": "Portfolio",
     "full_name": "dalozedidier-dot/Portfolio",
     "html_url": "https://github.com/dalozedidier-dot/Portfolio",
